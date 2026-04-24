@@ -1,5 +1,5 @@
 """
-Ejercicio 1 – Condicionales: declaración if simple.
+Ejercicio 1 -  Condicionales: declaración if simple.
 Comprueba si una edad es mayor o igual a 18 y muestra un mensaje.
 Ejecutar: python src/condicionales/ej01_if_basico.py
 """
